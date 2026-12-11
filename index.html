@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="M&amp;M Decoração - Decorações sofisticadas e personalizadas para Casamentos, Festas de 15 Anos e Aniversários.">
+    <title>M&amp;M Decoração | Casamentos, 15 Anos e Aniversários</title>
+
+    <!-- Tipografia Editorial & Moderna -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones & Estilos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo" aria-label="M&amp;M Decoração - Início">
+                <img src="img/logo.png" alt="Logo M&amp;M Decoração">
+                <div class="logo-brand">
+                    <span class="logo-title">M&amp;M</span>
+                    <span class="logo-sub">Decoração</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li class="nav-mobile-cta">
+                    <a href="https://wa.me/5579999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> Orçamento
+                    </a>
+                </li>
+            </ul>
+
+            <div class="header-actions">
+                <a href="https://wa.me/5579999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="social-pill whatsapp" title="Falar no WhatsApp" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/mmedecoracao" target="_blank" rel="noopener noreferrer" class="social-pill instagram" title="Seguir no Instagram" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO COM ARCO DE BALÕES 3D E NOME M&M ABAIXO -->
+    <section id="home" class="hero">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+            <div class="hero-brand-reveal">
+                <span class="hero-kicker">Decoração de Festas &amp; Eventos</span>
+                <h1 class="hero-mm-title">M&amp;M</h1>
+                <p class="hero-mm-subtitle">Transformamos sonhos em cenários inesquecíveis</p>
+            </div>
+
+            <p class="hero-description">
+                Projetos autorais com elegância, paletas exclusivas e acabamento impecável para
+                <strong>Casamentos</strong>, <strong>Festas de 15 Anos</strong> e <strong>Aniversários</strong>.
+            </p>
+
+            <div class="cta-buttons">
+                <a href="#contato" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Solicitar Orçamento
+                </a>
+                <a href="#galeria" class="btn btn-outline">
+                    <i class="fas fa-images"></i> Ver Galeria de Projetos
+                </a>
+            </div>
+
+            <div class="hero-highlights">
+                <span><i class="fas fa-gem"></i> Projetos Sob Medida</span>
+                <span><i class="fas fa-truck"></i> Montagem &amp; Desmontagem</span>
+                <span><i class="fas fa-calendar-check"></i> Atendimento Personalizado</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="services section-pad">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Especialidades</span>
+                <h2 class="section-title">Nossos Serviços</h2>
+                <p class="section-subtitle">Cada celebração tem uma identidade única. Cuidamos de todos os detalhes do conceito à montagem final.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Casamentos -->
+                <article class="service-card">
+                    <div class="service-media">
+                        <img src="img/foto cerimonia casamento.jpeg" alt="Decoração elegante para Casamentos">
+                        <span class="service-badge"><i class="fas fa-ring"></i> Casamentos</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>Casamentos</h3>
+                        <p>Cenários românticos e atemporais para cerimônia e recepção, unindo arranjos florais, tecidos nobres e iluminação acolhedora.</p>
+                        <ul class="service-checklist">
+                            <li><i class="fas fa-check"></i> Altar e passarela da cerimônia</li>
+                            <li><i class="fas fa-check"></i> Mesa do bolo, doces e convidados</li>
+                            <li><i class="fas fa-check"></i> Iluminação cênica e lounges</li>
+                            <li><i class="fas fa-check"></i> Paleta floral personalizada</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 15 Anos -->
+                <article class="service-card">
+                    <div class="service-media">
+                        <img src="img/niver 15 anos.jpeg" alt="Decoração moderna para Festas de 15 Anos">
+                        <span class="service-badge"><i class="fas fa-crown"></i> 15 Anos</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>Festas de 15 Anos</h3>
+                        <p>Produções marcantes para debutantes, do clássico ao moderno instagramável, com painéis especiais e cenografia de impacto.</p>
+                        <ul class="service-checklist">
+                            <li><i class="fas fa-check"></i> Painel principal e espaço para fotos</li>
+                            <li><i class="fas fa-check"></i> Arcos orgânicos de balões metalizados</li>
+                            <li><i class="fas fa-check"></i> Mesa de doces e entrada temática</li>
+                            <li><i class="fas fa-check"></i> Ambientação da pista e recepção</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Aniversários -->
+                <article class="service-card">
+                    <div class="service-media">
+                        <img src="img/aniversarioa de adulto.jpeg" alt="Decoração temática para Aniversários Adulto e Infantil">
+                        <span class="service-badge"><i class="fas fa-birthday-cake"></i> Aniversários</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>Aniversários</h3>
+                        <p>Festas infantis lúdicas e celebrações adultas sofisticadas, com temas exclusivos, arcos de balões 3D e mobiliário completo.</p>
+                        <ul class="service-checklist">
+                            <li><i class="fas fa-check"></i> Temas infantis e festas adultas</li>
+                            <li><i class="fas fa-check"></i> Esculturas e arcos desconstruídos</li>
+                            <li><i class="fas fa-check"></i> Painéis, cilindros e peças em acervo</li>
+                            <li><i class="fas fa-check"></i> Montagem rápida no salão ou em casa</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="processo" class="process section-pad">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Atendimento</span>
+                <h2 class="section-title">Como Funciona</h2>
+                <p class="section-subtitle">Do primeiro contato até o final da festa, você aproveita seu evento sem preocupações.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step">
+                    <span class="step-number">01</span>
+                    <h3>Ideia &amp; Data</h3>
+                    <p>Você envia o tipo de evento, a data e suas referências favoritas pelo nosso formulário ou WhatsApp.</p>
+                </div>
+                <div class="process-step">
+                    <span class="step-number">02</span>
+                    <h3>Projeto &amp; Paleta</h3>
+                    <p>Alinhamos cores, flores, balões, estilo do mobiliário e enviamos uma proposta detalhada sob medida.</p>
+                </div>
+                <div class="process-step">
+                    <span class="step-number">03</span>
+                    <h3>Reserva da Data</h3>
+                    <p>Com o orçamento aprovado, garantimos sua data exclusiva na agenda e iniciamos a preparação das peças.</p>
+                </div>
+                <div class="process-step">
+                    <span class="step-number">04</span>
+                    <h3>Montagem Completa</h3>
+                    <p>Nossa equipe monta tudo antes dos convidados chegarem e realiza a desmontagem após o evento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA COM FILTROS E LIGHTBOX -->
+    <section id="galeria" class="gallery section-pad">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfólio</span>
+                <h2 class="section-title">Galeria de Momentos</h2>
+                <p class="section-subtitle">Clique em qualquer projeto para visualizar em tela cheia e se inspirar para sua festa.</p>
+            </div>
+
+            <div class="gallery-filters" role="tablist" aria-label="Filtrar projetos por categoria">
+                <button class="filter-btn active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+                <button class="filter-btn" data-filter="casamento" role="tab" aria-selected="false">Casamento</button>
+                <button class="filter-btn" data-filter="15anos" role="tab" aria-selected="false">15 Anos</button>
+                <button class="filter-btn" data-filter="aniversario-adulto" role="tab" aria-selected="false">Aniversário Adulto</button>
+                <button class="filter-btn" data-filter="aniversario-crianca" role="tab" aria-selected="false">Aniversário Criança</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- CASAMENTO -->
+                <article class="gallery-item" data-category="casamento" data-title="Cerimônia de Casamento" data-desc="Decoração romântica para cerimônia com arranjos florais e ambientação acolhedora.">
+                    <img src="img/foto cerimonia casamento.jpeg" alt="Cerimônia de Casamento" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Casamento</span>
+                        <h4>Cerimônia de Casamento</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <article class="gallery-item" data-category="casamento" data-title="Altar &amp; Passarela Floral" data-desc="Composição elegante para o altar com detalhes delicados para o momento do sim.">
+                    <img src="img/cerimonia casamento2.jpeg" alt="Altar e Passarela de Casamento" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Casamento</span>
+                        <h4>Altar &amp; Passarela Floral</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <article class="gallery-item" data-category="casamento" data-title="Recepção de Casamento" data-desc="Cenário sofisticado preparado para recepcionar os convidados com charme e requinte.">
+                    <img src="img/casamento3.jpeg" alt="Recepção de Casamento" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Casamento</span>
+                        <h4>Recepção de Casamento</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <!-- 15 ANOS -->
+                <article class="gallery-item" data-category="15anos" data-title="Festa de 15 Anos Clássica" data-desc="Produção especial para debutantes com painel marcante e iluminação decorativa.">
+                    <img src="img/niver 15 anos.jpeg" alt="Decoração de Festa de 15 Anos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">15 Anos</span>
+                        <h4>Festa de 15 Anos Clássica</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <article class="gallery-item" data-category="15anos" data-title="Cenário Debutante Moderno" data-desc="Composição instagramável com balões, mesa cenográfica e paleta harmonizada.">
+                    <img src="img/15anos 2.jpeg" alt="Cenário Debutante 15 Anos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">15 Anos</span>
+                        <h4>Cenário Debutante Moderno</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <article class="gallery-item" data-category="15anos" data-title="Noite Inesquecível 15 Anos" data-desc="Detalhes encantadores para celebrar os 15 anos em grande estilo.">
+                    <img src="img/aniversario15anos3.jpeg" alt="Produção Completa 15 Anos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">15 Anos</span>
+                        <h4>Noite Inesquecível 15 Anos</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <!-- ANIVERSÁRIO ADULTO -->
+                <article class="gallery-item" data-category="aniversario-adulto" data-title="Aniversário Adulto Elegante" data-desc="Ambientação sofisticada com painel, arco orgânico e mesa decorada para celebrações adultas.">
+                    <img src="img/aniversarioa de adulto.jpeg" alt="Decoração de Aniversário Adulto" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Aniversário Adulto</span>
+                        <h4>Aniversário Adulto Elegante</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <article class="gallery-item" data-category="aniversario-adulto" data-title="Celebração Dourada &amp; Brilho" data-desc="Clima festivo com tons dourados, brilho e iluminação intimista para comemorar em grande estilo.">
+                    <img src="img/decoracao-ano-novo-03.jpg" alt="Decoração Dourada para Aniversário Adulto" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Aniversário Adulto</span>
+                        <h4>Celebração Dourada &amp; Brilho</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <!-- ANIVERSÁRIO CRIANÇA -->
+                <article class="gallery-item" data-category="aniversario-crianca" data-title="Aniversário Infantil Encantado" data-desc="Festa infantil cheia de cor, balões orgânicos e painel personalizado.">
+                    <img src="img/nivercrianca1.jpeg" alt="Decoração de Aniversário Infantil" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Aniversário Criança</span>
+                        <h4>Aniversário Infantil Encantado</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <article class="gallery-item" data-category="aniversario-crianca" data-title="Festa Infantil Lúdica" data-desc="Cenografia alegre pensada para encantar as crianças e render fotos incríveis.">
+                    <img src="img/anivercriança2.jpeg" alt="Festa Infantil Lúdica" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Aniversário Criança</span>
+                        <h4>Festa Infantil Lúdica</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+
+                <article class="gallery-item" data-category="aniversario-crianca" data-title="Tema Infantil &amp; Balões" data-desc="Mesa cenográfica completa com cilindros, painel temático e arcos coloridos.">
+                    <img src="img/tema-de-aniversario-infantil-01.jpg" alt="Tema Infantil e Balões" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Aniversário Criança</span>
+                        <h4>Tema Infantil &amp; Balões</h4>
+                    </div>
+                    <span class="gallery-zoom" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE A EMPRESA -->
+    <section id="sobre" class="about section-pad">
+        <div class="container about-content">
+            <div class="about-text">
+                <span class="section-tag">Nossa História</span>
+                <h2>Sobre a M&amp;M Decoração</h2>
+                <p>Com paixão por transformar espaços e criar memórias afetivas, a <strong>M&amp;M Decoração</strong> atua levando elegância, criatividade e cuidado artesanal para cada celebração.</p>
+                <p>Entendemos que um casamento, uma festa de 15 anos ou um aniversário acontece uma única vez naquele formato — por isso, cada arco de balões, arranjo e iluminação é planejado sob medida para refletir a personalidade dos anfitriões.</p>
+
+                <div class="values-grid">
+                    <div class="value-item">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <h4>Paixão</h4>
+                            <p>Dedicação em cada detalhe da criação à montagem.</p>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-star"></i>
+                        <div>
+                            <h4>Qualidade</h4>
+                            <p>Acervo selecionado, balões premium e acabamento limpo.</p>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <div>
+                            <h4>Criatividade</h4>
+                            <p>Combinações exclusivas para fugir do comum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-card">
+                <img src="img/logo.png" alt="Logo M&amp;M Decoração">
+                <h3>Nossa Missão</h3>
+                <p>Encantar cada celebração com beleza, pontualidade e afeto, transformando o seu evento em uma lembrança viva para você e seus convidados.</p>
+
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <strong class="stat-number" data-target="150">150+</strong>
+                        <span>Eventos Montados</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong class="stat-number" data-target="100">100%</strong>
+                        <span>Sob Medida</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="testimonials section-pad">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Quem Já Celebrou</span>
+                <h2 class="section-title">Depoimentos</h2>
+                <p class="section-subtitle">O carinho de clientes que confiaram seus momentos mais especiais à nossa equipe.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <blockquote class="testimonial-card">
+                    <div class="stars" aria-label="5 estrelas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>“A decoração dos 15 anos da minha filha superou todas as expectativas. O arco e a mesa do bolo ficaram exatamente como sonhamos!”</p>
+                    <footer>
+                        <strong>Carla Mendes</strong>
+                        <span>Festa de 15 Anos</span>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonial-card">
+                    <div class="stars" aria-label="5 estrelas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>“Pontuais, caprichosos e super atenciosos desde o primeiro orçamento. Nosso casamento ficou delicado e inesquecível.”</p>
+                    <footer>
+                        <strong>Mariana &amp; Lucas</strong>
+                        <span>Casamento</span>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonial-card">
+                    <div class="stars" aria-label="5 estrelas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>“Fizeram o aniversário do meu filho com um acabamento impecável nos balões e no painel. Todo mundo elogiou muito!”</p>
+                    <footer>
+                        <strong>Fernanda Rocha</strong>
+                        <span>Aniversário Infantil</span>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- DÚVIDAS FREQUENTES -->
+    <section id="faq" class="faq section-pad">
+        <div class="container faq-container">
+            <div class="section-header">
+                <span class="section-tag">Informações Úteis</span>
+                <h2 class="section-title">Perguntas Frequentes</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Com quanto tempo de antecedência devo reservar a data?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Para Casamentos e Festas de 15 Anos, recomendamos reservar com 3 a 6 meses de antecedência. Para aniversários menores, entre 30 e 60 dias costumam ser suficientes conforme disponibilidade na agenda.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Vocês cuidam da montagem e da desmontagem?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Nossa equipe entrega, monta toda a estrutura no horário combinado antes do início da festa e retorna após o término para fazer a retirada completa.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Posso personalizar cores, tema e estilo da decoração?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Com certeza. Todos os projetos são adaptados ao espaço do seu evento, ao tema escolhido e à sua paleta de cores preferida.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact section-pad">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <span class="section-tag tag-light">Orçamento Rápido</span>
+                <h2>Vamos transformar seu sonho em realidade?</h2>
+                <p>Preencha os dados do seu evento ao lado para enviar uma mensagem pronta direto para o nosso WhatsApp, ou chame diretamente pelo botão abaixo.</p>
+
+                <ul class="contact-details">
+                    <li><i class="fas fa-map-marker-alt"></i> Lagarto, SE e região</li>
+                    <li><i class="fas fa-clock"></i> Segunda a Sábado, 08h às 18h</li>
+                    <li><i class="fas fa-envelope"></i> contato@mmdecoracao.com.br</li>
+                </ul>
+
+                <div class="whatsapp-button-wrapper">
+                    <a href="https://wa.me/5579999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20decora%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome *</label>
+                        <input type="text" id="nome" required placeholder="Ex.: Maria Silva">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone / WhatsApp *</label>
+                        <input type="tel" id="telefone" required placeholder="(79) 99999-9999">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="tipo">Tipo de Evento *</label>
+                        <select id="tipo" required>
+                            <option value="">Selecione...</option>
+                            <option value="Casamento">Casamento</option>
+                            <option value="Festa de 15 Anos">Festa de 15 Anos</option>
+                            <option value="Aniversário Infantil">Aniversário Infantil</option>
+                            <option value="Aniversário Adulto">Aniversário Adulto</option>
+                            <option value="Chá de Bebê / Réveillon">Chá de Bebê / Réveillon</option>
+                            <option value="Outro">Outro Evento</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="dataEvento">Data Prevista *</label>
+                        <input type="date" id="dataEvento" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="local">Cidade ou Local da Festa</label>
+                    <input type="text" id="local" placeholder="Ex.: Lagarto - Salão ou Residência">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Detalhes / Ideias</label>
+                    <textarea id="mensagem" rows="4" placeholder="Conte qual tema, cores ou estilo você imagina para sua festa..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <i class="fab fa-whatsapp"></i> Enviar Orçamento pelo WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <img src="img/logo.png" alt="Logo M&amp;M Decoração" class="footer-logo">
+                <p>Decoração com charme, elegância e afeto para tornar casamentos, 15 anos e aniversários inesquecíveis.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Navegação</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Orçamento</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Especialidades</h3>
+                <ul class="footer-links">
+                    <li><a href="#servicos">Casamentos</a></li>
+                    <li><a href="#servicos">Festas de 15 Anos</a></li>
+                    <li><a href="#servicos">Aniversário Infantil</a></li>
+                    <li><a href="#servicos">Aniversário Adulto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contato &amp; Redes</h3>
+                <p><i class="fas fa-phone"></i> (79) 99999-9999</p>
+                <p><i class="fas fa-map-marker-alt"></i> Lagarto, SE</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/mmedecoracao" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/5579999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#galeria" aria-label="Portfólio"><i class="fas fa-images"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 M&amp;M Decoração. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a href="https://wa.me/5579999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Conversar no WhatsApp" title="Solicitar orçamento no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- LIGHTBOX GALERIA -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxTitle">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fechar visualização">&times;</button>
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Foto anterior"><i class="fas fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="">
+            <div class="lightbox-caption">
+                <span id="lightboxCat"></span>
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Próxima foto"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
